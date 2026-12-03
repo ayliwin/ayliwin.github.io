@@ -1,36 +1,28 @@
-# Aylin Roshani — Personal Portfolio
+# Aylin Roshani — AI & Software Portfolio
 
-A bilingual (English/Persian), responsive, dark-themed personal portfolio built with HTML, CSS and vanilla JavaScript. It is ready to publish with GitHub Pages.
+A bilingual (English/Persian), responsive portfolio built with HTML, CSS and vanilla JavaScript for GitHub Pages. The content is centred on Artificial Intelligence and Machine Learning, with software development and networking as complementary areas.
 
 ## Files
+- `index.html` — page structure and bilingual portfolio content
+- `style.css` — responsive visual design, typography and animations
+- `script.js` — language switch, mobile navigation and scroll reveal
+- `assets/profile.webp` — profile image used by the page
 
-- `index.html` — page structure and content
-- `style.css` — responsive visual design
-- `script.js` — English/Persian language switch and current year
+## Content accuracy
+- WildLens is presented as a prototype.
+- Machine Learning Case Studies describes practice work with heart-disease classification, customer segmentation and an exploratory kidney-cancer dataset.
+- IranSmartTour is clearly labelled as a concept, not a completed recommendation model.
+- Skills are not represented as certifications or professional-level claims.
 
 ## Before publishing
+1. Confirm that the email address and GitHub username in `index.html` are correct.
+2. Add repository/demo links to individual projects only when those links exist.
+3. Test English and Persian layouts on desktop and mobile.
 
-1. Review the biography and make sure it accurately represents you.
-2. Check the email address and GitHub username in `index.html`.
-3. Update project descriptions and statuses as your projects progress.
-4. Add public demo/source-code links only when they are ready.
+## Publish to GitHub Pages
+1. Back up the current repository files.
+2. Replace the repository-root `index.html`, `style.css`, `script.js`, and `assets/profile.webp`.
+3. Commit and push to the `main` branch.
+4. Ensure GitHub Pages deploys from `main` and `/(root)`.
 
-## Publish with GitHub Pages
-
-1. Create a repository on GitHub. For the main profile site, name it exactly `ayliwin.github.io` (the name must match your GitHub username).
-2. Upload `index.html`, `style.css`, `script.js` and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for deployment. Your site should appear at `https://ayliwin.github.io`.
-
-If you use a repository with a different name, the address will instead be `https://ayliwin.github.io/REPOSITORY-NAME/`.
-
-## Run locally
-
-Open `index.html` in a browser. No build tools or package installation are required.
-
-## Notes
-
-- The site uses Google Fonts when an internet connection is available; system fallback fonts are included.
-- This is a static portfolio. Do not add private information such as a home address or personal identification details.
+No React, npm install or build command is required. Open `index.html` locally to preview.
